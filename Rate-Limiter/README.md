@@ -40,3 +40,11 @@ class RateLimiter:
 - Cleanup old records
 - Thread safety
 - Multiple strategies/tiers
+
+
+## Have to do later
+- Advanced (9+/10):
+- Implement Token Bucket algorithm as alternative
+- Implement Fixed Window algorithm
+- Add strategy pattern to switch algorithms
+- Thread safety with mutex
