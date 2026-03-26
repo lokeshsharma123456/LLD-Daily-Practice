@@ -1,0 +1,33 @@
+TEST 1: Basic Put and Get
+get(1): 1 (expected: 1)
+get(2): 2 (expected: 2)
+
+TEST 2: Eviction when capacity exceeded
+get(1): 1 (expected: 1)
+get(2): -1 (expected: -1)
+get(3): 3 (expected: 3)
+
+TEST 3: Same frequency, evict oldest (LRU order)+++++++++++++++
+get(1): -1 (expected: -1)
+get(2): 2 (expected: 2)
+get(3): 3 (expected: 3)
+
+TEST 4: Update existing key
+get(1): 10 (expected: 10)
+get(2): -1 (expected: -1)
+get(1): 10 (expected: 10)
+
+TEST 5: Multiple accesses on same key
+get(1): 1
+get(1): 1
+get(2): 2
+get(3): -1 (expected: -1)
+get(4): 4 (expected: 4)
+
+TEST 6: Access non-existent key
+get(5): -1 (expected: -1)
+
+TEST 7: Capacity 1
+get(1): -1 (expected: -1)
+get(2): 2 (expected: 2)
+
