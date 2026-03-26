@@ -60,5 +60,6 @@ namespace ParkingLotApp
                 }
             }
             Console.WriteLine("No free spots available.");
+        }
     }
 }
