@@ -1,0 +1,15 @@
+/media/lokesh/087011A8087011A8/LLD/LLD-Daily-Practice/ParkingLot/ParkingLotApp/obj/Debug/net10.0/ParkingLotApp.GeneratedMSBuildEditorConfig.editorconfig
+/media/lokesh/087011A8087011A8/LLD/LLD-Daily-Practice/ParkingLot/ParkingLotApp/obj/Debug/net10.0/ParkingLotApp.AssemblyInfoInputs.cache
+/media/lokesh/087011A8087011A8/LLD/LLD-Daily-Practice/ParkingLot/ParkingLotApp/obj/Debug/net10.0/ParkingLotApp.AssemblyInfo.cs
+/media/lokesh/087011A8087011A8/LLD/LLD-Daily-Practice/ParkingLot/ParkingLotApp/obj/Debug/net10.0/ParkingLotApp.csproj.CoreCompileInputs.cache
+/media/lokesh/087011A8087011A8/LLD/LLD-Daily-Practice/ParkingLot/ParkingLotApp/obj/Debug/net10.0/ParkingLotApp.sourcelink.json
+/media/lokesh/087011A8087011A8/LLD/LLD-Daily-Practice/ParkingLot/ParkingLotApp/bin/Debug/net10.0/ParkingLotApp
+/media/lokesh/087011A8087011A8/LLD/LLD-Daily-Practice/ParkingLot/ParkingLotApp/bin/Debug/net10.0/ParkingLotApp.deps.json
+/media/lokesh/087011A8087011A8/LLD/LLD-Daily-Practice/ParkingLot/ParkingLotApp/bin/Debug/net10.0/ParkingLotApp.runtimeconfig.json
+/media/lokesh/087011A8087011A8/LLD/LLD-Daily-Practice/ParkingLot/ParkingLotApp/bin/Debug/net10.0/ParkingLotApp.dll
+/media/lokesh/087011A8087011A8/LLD/LLD-Daily-Practice/ParkingLot/ParkingLotApp/bin/Debug/net10.0/ParkingLotApp.pdb
+/media/lokesh/087011A8087011A8/LLD/LLD-Daily-Practice/ParkingLot/ParkingLotApp/obj/Debug/net10.0/ParkingLotApp.dll
+/media/lokesh/087011A8087011A8/LLD/LLD-Daily-Practice/ParkingLot/ParkingLotApp/obj/Debug/net10.0/refint/ParkingLotApp.dll
+/media/lokesh/087011A8087011A8/LLD/LLD-Daily-Practice/ParkingLot/ParkingLotApp/obj/Debug/net10.0/ParkingLotApp.pdb
+/media/lokesh/087011A8087011A8/LLD/LLD-Daily-Practice/ParkingLot/ParkingLotApp/obj/Debug/net10.0/ParkingLotApp.genruntimeconfig.cache
+/media/lokesh/087011A8087011A8/LLD/LLD-Daily-Practice/ParkingLot/ParkingLotApp/obj/Debug/net10.0/ref/ParkingLotApp.dll
