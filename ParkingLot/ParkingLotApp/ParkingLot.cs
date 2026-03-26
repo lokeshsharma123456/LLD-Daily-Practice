@@ -44,5 +44,21 @@ namespace ParkingLotApp
             parkingFloors[floorIndex].parkingSpots[spotIndex].removeVehicle();
             Console.WriteLine($"Vehicle removed from Floor {floorIndex}, Spot {spotIndex}.");
         }
+
+        public void firstFreeSpot()
+        {
+            for (int i = 0; i < parkingFloors.Count; i++)
+            {
+                var floor = parkingFloors[i];
+                for (int j = 0; j < floor.parkingSpots.Count; j++)
+                {
+                    if (floor.parkingSpots[j].isAvailable())
+                    {
+                        Console.WriteLine($"First free spot found at Floor {i}, Spot {j}.");
+                        return;
+                    }
+                }
+            }
+            Console.WriteLine("No free spots available.");
     }
 }
